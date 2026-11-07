@@ -4,7 +4,7 @@ ___
 ## official_data.grf
 !!! note
 	Contains every resource file (sprites/textures), not present in kRO data.grf based on various other servers, just as jRO, iRO etc.  
-	Base Client is 2025-07-16, compares against 2025-12-04 and 2026-02-19 kRO before starting with jRO, etc.
+	Base Client is 2025-07-16, compares against WARPGATE's 2026-10-17 kRO content before starting with jRO, etc.
 	
 	!!! example "Folder Structure"
 		* sprite   
@@ -29,16 +29,3 @@ ___
 * [MediaFire - Zip](https://www.mediafire.com/file/mkdufl2wyrchvjd/official_data.zip/file)
 * [Google Drive - GRF](https://drive.google.com/file/d/1v5hXTx6eV3L4nXC5mPM46JqGgs_pgq19/view?usp=sharing)
 * [Google Drive - ZIP](https://drive.google.com/file/d/1ioKGCMpQMFW-GxexK8Mj2w372mtHaR8a/view?usp=sharing)
-___
-## kro_data.grf
-!!! note
-	Contains kRo updates which are newer than 2025-07, therefore would require a client with GRF v3 (0x300) support and a client to deal with the new GRF Encryption.  
-	Client data compared with:
-	
-	* 2025-12-04 - Full Client (by Skylove)
-	* 2026-02-17 - contains on the new files from the `data-unpacked-diff-cleaned.grf` (2026-03-04 data) GRF provided by Ai4rei.
-
-* [MediaFire - GRF](https://www.mediafire.com/file/7uyjg0xd0w9t6ao/kro_data.grf/file)
-* [MediaFire - ZIP](https://www.mediafire.com/file/of492w18j2vcssn/kro_data.zip/file)
-* [Google Drive - GRF](https://drive.google.com/file/d/1Bikzi8lyGd4tw3VOO6xdkRZ7ARzF8YBI/view?usp=sharing)
-* [Google Drive - ZIP](https://drive.google.com/file/d/1dtKtrXQBJtTRuaPHCfy3mtQ4nb4FCFEy/view?usp=sharing)
